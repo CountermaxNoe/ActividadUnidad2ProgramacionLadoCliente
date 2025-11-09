@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Estadisticas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Estadisticas Generales</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Habitaciones</a>
+        <a href="reservas.html">Reservas</a>
+        <a href="estadisticas.html">Estadísticas</a>
+    </nav>
+    <div id="estadisticas" class="vista activa">
+        <h2>Estadísticas generales</h2>
+        <p id="totalHabitaciones"></p>
+        <p id="ocupadas"></p>
+        <p id="libres"></p>
+        <p id="totalIngresos"></p>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        inicializarHabitaciones();
+        actualizarEstadisticas();
+    </script>
+</body>
+</html>

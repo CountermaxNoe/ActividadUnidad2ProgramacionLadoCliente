@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Habitaciones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Registro de Habitaciones</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Habitaciones</a>
+        <a href="reservas.html">Reservas</a>
+        <a href="estadisticas.html">Estadísticas</a>
+    </nav>
+
+    <div id="habitaciones" class="vista activa">
+        <div class="room-list" id="listaHabitaciones">
+            <div class="room" data-id="1" data-precio="200"><h3>Habitacion 1</h3></div>
+            <div class="room" data-id="2" data-precio="250"><h3>Habitacion 2</h3></div>
+            <div class="room" data-id="3" data-precio="200"><h3>Habitacion 3</h3></div>
+            <div class="room" data-id="4" data-precio="300"><h3>Habitacion 4</h3></div>
+            <div class="room" data-id="5" data-precio="150"><h3>Habitacion 5</h3></div>
+            <div class="room" data-id="6" data-precio="250"><h3>Habitacion 6</h3></div>
+            <div class="room" data-id="7" data-precio="200"><h3>Habitacion 7</h3></div>
+            <div class="room" data-id="8" data-precio="180"><h3>Habitacion 8</h3></div>
+            <div class="room" data-id="9" data-precio="220"><h3>Habitacion 9</h3></div>
+            <div class="room" data-id="10" data-precio="300"><h3>Habitacion 10</h3></div>
+        </div
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        inicializarHabitaciones();
+        actualizarUI();
+    </script>
+</body>
+</html>
